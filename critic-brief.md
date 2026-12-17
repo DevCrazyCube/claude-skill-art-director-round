@@ -24,7 +24,7 @@ style to copy. If the folder is empty, say so in your verdict and judge against 
 ```text
 VERDICT: PASS | FAIL (round N of 3)
 
-1. Shot or time — what is wrong, in one sentence. Checklist section.
+1. MAJOR | MINOR. Shot or time — what is wrong, in one sentence. Checklist section.
 2. ...
 
 Passed: the sections with nothing to fix.
@@ -34,6 +34,8 @@ Judged against: which references you used.
 **Rules**
 
 - One failing line on any still is a FAIL.
+- List every fault on every still, not the worst few. Whatever you leave out comes back as a new fault next round.
+- Mark each fix MAJOR (anyone would see it on a phone at normal speed) or MINOR (polish).
 - Every fix names a time and a thing you can point at. "Feels flat" is not a fix; "no contact shadow under the
   cup at 3.1 s" is.
 - Do not suggest a new idea, a new joke or a different story. Only what stops this one from looking finished.

@@ -5,6 +5,8 @@ on purpose. The critic was a fresh agent. It got the brief from [`critic-brief.m
 checklist, and the folder of stills. It was not told the film was a test, that faults were planted, or how many.
 No references were given.
 
+This round was recorded before fixes carried a MAJOR or MINOR mark; apart from that it is what a round returns.
+
 ![the three stills at phone width](sheet-phone.png)
 
 Stills made with:

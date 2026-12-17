@@ -14,6 +14,11 @@ So before a final render, a **separate** critic looks at stills and says PASS or
 
 ## How to run it
 
+0. **Brief the builder before the first frame.** Give whoever builds the shots the checklist below, plus the
+   faults earlier pieces in the same series failed on. Before round 1 the builder cuts their own phone-width
+   stills and answers every checklist line in writing. Five 3D pieces in a row failed all three rounds with 8 to 21
+   fixes a round, about an hour each, on the same kinds of fault (value separation, neighbouring shot sizes,
+   contact shadows, captions on the action, an empty lower third): faults the builder could have built out.
 1. **Make the stills.** One per shot at least, and one per second for long shots, each at full size and at
    390 px wide (a phone). The script does both and builds contact sheets:
 
@@ -28,9 +33,15 @@ So before a final render, a **separate** critic looks at stills and says PASS or
 3. **Start a fresh critic agent.** It has not seen the script, the brief or your notes. Give it
    `critic-brief.md` filled in: where the stills are, where the references are, and the checklist. Tell it to
    read every still at both sizes.
-4. **It returns PASS or FAIL** and, on a FAIL, a numbered list of fixes, each naming the shot and time.
-5. **Fix every number and run it again with a new critic.** At most three rounds. If round three still fails,
-   stop and take the list to the owner instead of rendering.
+4. **It returns PASS or FAIL** and, on a FAIL, a numbered list of fixes, each naming the shot and time and marked
+   major (anyone sees it on a phone at normal speed) or minor (polish). The list is complete: every fault on every
+   shot. A round 1 that names only the worst few costs a round later, when the rest turns up as "new".
+5. **Fix every number and run it again with a new critic.** A fix can cause a new fault (a tighter frame moves a
+   caption onto a hand), so before the next round the fixer re-checks every shot they touched against the whole
+   checklist. At most three rounds. If round three still fails, stop and take the list to the owner instead of
+   rendering, with the contact sheet and a recommendation. Don't start a fourth round on your own: each time this
+   came up the owner chose to have the list fixed (once only the majors), each fix checked on new stills in
+   writing, and the piece posted.
 6. **If you cannot start an agent,** do the round yourself, in writing, shot by shot: open each still, answer
    each checklist line for it, and write the answer down. Reading your own stills without writing is not a round.
 
@@ -78,15 +89,15 @@ One fail on any line is a FAIL for the piece.
 ```text
 VERDICT: FAIL (round 1 of 3)
 
-1. Shot 2, 3.1 s — the mug floats 6 px above the table; no contact shadow. Props.
-2. Shot 3, 6.0 s — the caption covers the left character's eyes at phone width. Finish.
-3. Shots 1 and 2 — both are medium shots a few percent apart; the cut reads as a jump. Composition.
+1. MAJOR. Shot 2, 3.1 s — the mug floats 6 px above the table; no contact shadow. Props.
+2. MAJOR. Shot 3, 6.0 s — the caption covers the left character's eyes at phone width. Finish.
+3. MINOR. Shots 1 and 2 — both are medium shots a few percent apart; the cut reads as a jump. Composition.
 
 Passed: dead space, the set, acting.
 Judged against: 2 approved references (ref/a, ref/b). No style sheets were given.
 ```
 
-Each fix names a shot, a time, what is wrong in one sentence, and the checklist section. "Feels off" is not a fix.
+Each fix names its weight, a shot, a time, what is wrong in one sentence, and the checklist section. "Feels off" is not a fix.
 
 ## Rules
 
